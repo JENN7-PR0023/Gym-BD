@@ -1,0 +1,185 @@
+:root {
+    --primary-color: #111317;
+    --primary-color-light: #1f2125;
+    --primary-color-extra-light: #2d2e31;
+    --secondary-color: #f9ac54;
+    --secondary-color-dark: #d79447;
+    --text-light: #d1d5db;
+    --white: #ffffff;
+    --button-gradient: linear-gradient(135deg, var(--secondary-color), var(--secondary-color-dark));
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--primary-color);
+    color: var(--text-light);
+}
+
+.container {
+    background-color: var(--primary-color-light);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+    color: var(--white);
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.btn {
+    background: var(--button-gradient);
+    color: var(--white);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th, td {
+    padding: 1rem;
+    text-align: left;
+    color: var(--white);
+}
+
+th {
+    background-color: var(--primary-color-extra-light);
+}
+
+tr:nth-child(even) {
+    background-color: var(--primary-color-light);
+}
+
+tr:hover {
+    background-color: var(--primary-color-extra-light);
+}
+
+.modal-content {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border-radius: 8px;
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--primary-color-extra-light);
+}
+
+.modal-title {
+    color: var(--white);
+}
+
+.form-control {
+    background-color: var(--primary-color-light);
+    color: var(--white);
+    border: 1px solid var(--primary-color-extra-light);
+    border-radius: 5px;
+}
+
+.form-control:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 5px var(--secondary-color);
+}
+
+select.form-control {
+    appearance: none;
+    padding: 0.8rem;
+    height: auto;
+}
+
+
+.close {
+    color: var(--white);
+    opacity: 0.8;
+}
+
+.close:hover {
+    opacity: 1;
+}
+
+.modal-footer {
+    border-top: 1px solid var(--primary-color-extra-light);
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.action-buttons button {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+    width: auto;
+    min-width: 100px;
+    background: var(--button-gradient);
+    border: none;
+    color: var(--white);
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.action-buttons button:hover {
+    transform: scale(1.05);
+}
+
+.action-buttons button:active {
+    transform: scale(0.98);
+}
+
+
+
+.btn-volver {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    background-color: var(--secondary-color);
+    color: var(--white);
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 50%;
+    font-size: 2.6rem;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-volver:hover {
+    background-color: var(--secondary-color-dark);
+    transform: scale(1.1);
+}
+
+.btn-volver:active {
+    transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+    .btn-volver {
+        width: 45px;
+        height: 45px;
+        padding: 0.5rem;
+        font-size: 1.3rem;
+    }
+}
